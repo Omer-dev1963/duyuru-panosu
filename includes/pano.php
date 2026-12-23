@@ -103,7 +103,7 @@ function sqlite_hazirla(PDO $pdo): void
         ['Final Sınav Takvimi Yayımlandı', 'Sınav', 3, '2026-2027 Güz dönemi final sınav tarihleri ve derslik listeleri ilan edilmiştir.', 1],
         ['İnternet Programcılığı I Proje Sunumları', 'Akademik', 3, '14. hafta dönem projesi sunumları canlı hosting adresi üzerinden yapılacaktır.', 2],
         ['Kariyer Günleri: Bursa Yazılım Buluşması', 'Etkinlik', 2, 'Bursa Teknoloji Geliştirme Bölgesi firmalarıyla söyleşi ve staj standları açılacaktır.', 3],
-        ['Kütüphane Gece Çalışma Saatleri Uzatıldı', 'Genel', 1, 'Final haftası boyunca okuma salonları saat 22.00''ye kadar açık olacaktır.', 4],
+        ['Kütüphane Gece Çalışma Saatleri Uzatıldı', 'Genel', 1, 'Final haftası boyunca okuma salonları saat 22.00\'ye kadar açık olacaktır.', 4],
         ['Laboratuvar Bakım Bildirimi', 'Acil', 3, 'B-Blok 2. laboratuvarda Cuma 17.00 sonrası bakım yapılacaktır.', 5],
         ['Staj Defteri Teslim Rehberi Güncellendi', 'Akademik', 2, 'Zorunlu staj başvuru ve teslim formları güncel şablonla yenilenmiştir.', 6],
         ['Açık Kaynak ve Git Atölyesi', 'Etkinlik', 2, 'GitHub iş akışı ve branch yönetimi için ücretsiz atölye düzenlenecektir.', 7],
