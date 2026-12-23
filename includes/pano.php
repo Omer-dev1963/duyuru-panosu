@@ -107,7 +107,7 @@ function sqlite_hazirla(PDO $pdo): void
         ['Laboratuvar Bakım Bildirimi', 'Acil', 3, 'B-Blok 2. laboratuvarda Cuma 17.00 sonrası bakım yapılacaktır.', 5],
         ['Staj Defteri Teslim Rehberi Güncellendi', 'Akademik', 2, 'Zorunlu staj başvuru ve teslim formları güncel şablonla yenilenmiştir.', 6],
         ['Açık Kaynak ve Git Atölyesi', 'Etkinlik', 2, 'GitHub iş akışı ve branch yönetimi için ücretsiz atölye düzenlenecektir.', 7],
-        ['Mazeret Sınavı Başvuru Son Günü', 'Sınav', 3, 'Raporlu öğrencilerin dilekçelerini Çarşamba 17.00''ye kadar teslim etmeleri gerekir.', 8],
+        ['Mazeret Sınavı Başvuru Son Günü', 'Sınav', 3, 'Raporlu öğrencilerin dilekçelerini Çarşamba 17.00\'ye kadar teslim etmeleri gerekir.', 8],
         ['Öğrenci Kulüpleri Yeni Dönem Kayıtları', 'Genel', 1, 'Yazılım ve Yapay Zekâ toplulukları yeni üye kayıtlarını almaya başladı.', 9],
     ];
     $stmt = $pdo->prepare('INSERT INTO duyurular (baslik, kategori, onem, icerik, yazar_id, yayin_tarihi) VALUES (:b, :k, :o, :i, 1, :t)');
